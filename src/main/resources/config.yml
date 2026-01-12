@@ -1,0 +1,17 @@
+# This is where you can define the rewards including: tier name, chance, tokens earned when won, and a custom message
+rewards:
+  legendary:
+    chance: 5
+    tokens: 5
+    # message: "You won 5 tokens!" # Option per-reward custom message (still with placeholders)
+  normal:
+    chance: 50
+    tokens: 1
+
+
+### Optional items
+default_message: "&cCongratulations, &d%player%&c! You won &d%tokens% &ctokens!" # Available placeholders: %tokens%, %player%, %rariry%, %chance%
+colorCodeChar: '&' # The color code character for chat colors
+debug: false # a more verbose logging of the plugin running
+noMessage: false # make true to not send any player message
+enabled: true # enable/disable the plugin with this flag

@@ -1,0 +1,14 @@
+name: PixelmonTokenRewards
+version: 1.0
+author: S1ant
+main: club.s1ant.pixelmontokenrewards.PixelmonTokenRewards
+api-version: 1.16
+depend: [TokenManager]
+website: github.com/realS1ant/PixelmonTokenRewards
+commands:
+  pixelmontokenrewards:
+    aliases: ptr
+    permission: 'pixelmontokenrewards.admin'
+permissions:
+  pixelmontokenrewards.admin:
+    description: permission for managing the plugin
